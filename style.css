@@ -6,7 +6,7 @@
     justify-content: center;
     align-items: center;
     overflow: hidden;
-    animation: grow 5s forward;
+    animation: grow 5s forwards;
     position: absolute;
 }
 
